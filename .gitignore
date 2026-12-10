@@ -1,0 +1,14 @@
+# Local credentials
+.env
+
+# OAuth token cache (contains access/refresh tokens)
+.itad_tokens.json
+
+# Exported data
+collection.json
+copies.json
+waitlist.json
+
+# Python
+__pycache__/
+*.py[cod]
