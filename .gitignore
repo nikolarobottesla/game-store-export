@@ -3,11 +3,14 @@
 
 # OAuth token cache (contains access/refresh tokens)
 .itad_tokens.json
+.epic_tokens.json
 
 # Exported data
 collection.json
 copies.json
 waitlist.json
+epic_library.json
+epic_library_raw.json
 
 # Python
 __pycache__/
